@@ -31,9 +31,10 @@ function TechCard({
 	isReady = false,
 }) {
 	const [animating, setAnimating] = useState(false);
+	const [nameVisible, setNameVisible] = useState(false);
 	const timeoutRef = useRef();
 
-	// Mover lógica de clases DENTRO del componente - BRUTAL
+	// Mover lógica de clases DENTRO del componente
 	const cardClasses = useMemo(
 		() =>
 			`duration-300 sm:shadow-sm sm:not-hover:delay-0 sm:hover:delay-0 ${
@@ -52,6 +53,11 @@ function TechCard({
 		timeoutRef.current = setTimeout(() => setAnimating(false), 1000);
 	}, [animating]);
 
+	const handleClick = useCallback(() => {
+		trigger();
+		setNameVisible((visible) => !visible);
+	}, [trigger]);
+
 	const animationClasses = useMemo(
 		() =>
 			animating
@@ -69,11 +75,20 @@ function TechCard({
 	);
 
 	return (
-		<div
-			onClick={trigger}
+		<button
+			type="button"
+			aria-label={name}
+			aria-pressed={nameVisible}
+			onClick={handleClick}
 			onMouseEnter={trigger}
-			className={`${BASE_CLASSES} ${cardClasses}`}
+			className={`${BASE_CLASSES} ${cardClasses} focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-blue`}
 		>
+			<span
+				aria-hidden="true"
+				className={`pointer-events-none absolute bottom-full left-1/2 z-30 mb-1 -translate-x-1/2 whitespace-nowrap rounded border border-accent-blue-bold bg-dg-0 px-2 py-1 text-sm font-semibold text-pearl shadow-lg group-hover:opacity-85 group-focus-visible:opacity-100 ${nameVisible ? 'opacity-85' : 'opacity-0'}`}
+			>
+				{name}
+			</span>
 			<div className="grid h-auto w-auto place-items-center perspective-near perspective-origin-center transform-3d">
 				{type === 'font' ? (
 					<div
@@ -91,8 +106,7 @@ function TechCard({
 					</div>
 				)}
 			</div>
-			<span className="sr-only">{name}</span>
-		</div>
+		</button>
 	);
 }
 

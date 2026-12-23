@@ -6,9 +6,9 @@ import useIsReady from '@/hooks/useIsReady';
 import TechCard from '@/components/molecules/TechCard';
 import {
 	conditionalIcons,
-	hobbyIcons,
 	langIcons,
 	techIcons,
+	toolIcons,
 } from '@/data/techStack';
 
 const SECTIONS = [
@@ -27,9 +27,9 @@ const SECTIONS = [
 		secondaryDelay: 'delay-[200ms]',
 	},
 	{
-		icons: hobbyIcons,
-		title: 'Hobbies',
-		id: 'hobbies',
+		icons: toolIcons,
+		title: 'Herramientas, datos y QA',
+		id: 'tools-data-qa',
 		delay: 'delay-[3000ms]',
 		secondaryDelay: 'delay-[300ms]',
 	},

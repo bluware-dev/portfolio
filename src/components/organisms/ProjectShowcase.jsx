@@ -95,12 +95,13 @@ export default function ProjectShowcase({ items = [] }) {
 	}
 
 	return (
-		<div className="relative mx-auto w-full sm:max-w-md md:max-w-lg lg:max-w-2xl">
+		<div className="relative mx-auto flex min-h-164 w-full flex-col sm:min-h-136 sm:max-w-md md:max-w-lg lg:max-w-2xl">
 			{/* Proyecto */}
 			<a
 				href={items[index].url}
-				aria-label="Ir al Proyecto"
+				aria-label={`Abrir ${items[index].title}`}
 				target="_blank"
+				rel="noopener noreferrer"
 			>
 				<div
 					className={`bg-dg-0/50 hover:bg-dg-0/80 hover:text-accent-blue h-80 rounded border p-4 font-semibold transition ease-out not-sm:h-120 hover:drop-shadow-2xl sm:h-101 ${verboseAnim} ${indexAnim} ${verbose ? 'bg-dg-0/70 text-accent-orange-bold pr-2' : ''}`}
@@ -124,9 +125,21 @@ export default function ProjectShowcase({ items = [] }) {
 			<div className="text-shadow-accent-orange-dark text-lg-2 text-center text-xl font-semibold text-shadow-lg">
 				{items[index].description}
 			</div>
+			{items[index].docsUrl ? (
+				<div className="mt-1 text-center">
+					<a
+						href={items[index].docsUrl}
+						target="_blank"
+						rel="noopener noreferrer"
+						className="text-lg-1 underline decoration-dotted underline-offset-4 hover:text-accent-blue"
+					>
+						Documentación de {items[index].title}
+					</a>
+				</div>
+			) : null}
 
 			{/* Botones de Navegacion */}
-			<div className="mt-2 flex justify-between select-none">
+			<div className="mt-auto flex justify-between pt-2 select-none">
 				<Button
 					onClick={() => triggerIndex('prev')}
 					className={BUTTON_BASE + ' active:bg-lg-3 active:text-dg-1'}
@@ -138,7 +151,7 @@ export default function ProjectShowcase({ items = [] }) {
 					onClick={triggerVerbose}
 					className={`${BUTTON_VERBOSE} duration-200 ${
 						verbose
-							? 'bg-lg-3/80 hover:bg-lg-3/100 text-dg-0 text-shadow-dg-0/25 active:bg-dg-0 active:text-lg-3 border-2 font-semibold'
+							? 'bg-lg-3/80 hover:bg-lg-3 text-dg-0 text-shadow-dg-0/25 active:bg-dg-0 active:text-lg-3 border-2 font-semibold'
 							: 'bg-dg-0/50 hover:bg-dg-0/95 text-shadow-lg-3/25 active:bg-lg-3 active:text-dg-1 border'
 					}`}
 				>

@@ -1,54 +1,73 @@
 /**
- * projects.js
- *
- * Mock de proyectos para showcase productivo.
- * Cada categoría (atomic, molecular, organism) agrupa proyectos
- * según nivel de complejidad/composición.
- * @example Ejemplo de slot vacío
- *  {
- *  	id: 'atm-1',
- *  	title: 'Atomic Component',
- *  	description: 'Breve...',
- *  	verbose: `Detalles técnicos...`,
- *  	url: 'https://...',
- *  	image: '/assets/placeholders/atomic-1.png',
- *  },
+ * Proyectos destacados mostrados en una lista única.
  */
-export const projects = {
-	atomico: [],
+export const projects = [
+	{
+		id: 'blustore-api',
+		title: 'Blustore API',
+		image: 'images/blustore-api.webp',
+		description:
+			'API REST minimalista y modular para autenticación y gestión de productos.',
+		verbose: `API REST desarrollada con Express.js y JavaScript.
 
-	molecular: [
-		{
-			id: 'portfolio',
-			title: 'Portfolio',
-			description: 'Portfolio estilo pixel retro-futurista cyber-noir.',
-			verbose: `Stack: React | React Router | Vite | TailwindCSS
+Utiliza Firebase Firestore como base de datos NoSQL y autenticación mediante JWT.
 
-Custom Hooks:
-- useDelivery, useIsReady, useFakedFirstRender
-- useElementSize, useFakeFirstRender
+Tecnologías: JavaScript, Node.js, Express.js, Firebase, Firestore y JWT.`,
+		url: 'https://github.com/bluware-dev/blustore-api',
+		docsUrl: 'https://blustore-api.vercel.app/docs',
+	},
+	{
+		id: 'minimal-notes-cli',
+		title: 'Minimal Notes CLI',
+		image: 'images/minimal-notes.webp',
+		description:
+			'CLI en Python para gestionar notas con SQLite e integración con Google Gemini.',
+		verbose: `CLI desarrollada en Python con Typer para la gestión de notas mediante SQLite e integración con la API de Google Gemini.
 
-Custom TailwindCSS:
-- Modular styles/, @theme, @utilities, @font
-- Tokens CSS, paleta cyber-noir, acentos neón
+Tecnologías: Python, Typer, SQLite y Google Gemini API.`,
+		url: 'https://github.com/bluware-dev/data-analysis',
+	},
+	{
+		id: 'data-analysis',
+		title: 'Data Analysis',
+		image: 'images/data-analysis.webp',
+		description:
+			'Repositorio personal de estudio de análisis de datos con Python.',
+		verbose: `Incluye notebooks y ejercicios prácticos de análisis exploratorio, manipulación y limpieza de datos, análisis estadístico y visualización.
 
-UI/UX:
-- Atomic Design completo (atoms → templates)
-- Responsividad avanzada con edge cases
-- Escalado dinámico, pixel-perfect grid
+Tecnologías: Python, NumPy, Pandas, Matplotlib, Seaborn, Plotly, Jupyter Notebook y Google Colab.`,
+		url: 'https://github.com/bluware-dev/data-analysis',
+	},
+	{
+		id: 'qa-automation-testing',
+		image: 'images/automation-qa.webp',
+		title: 'QA Automation Testing',
+		description:
+			'Framework de automatización de pruebas UI y API desarrollado con Python y Pytest.',
+		verbose: `Utiliza Selenium WebDriver y Requests, implementa Page Object Model, parametrización de datos y generación de reportes HTML.
 
-Animaciones:
-- Cards + Flip 3D: rotate-x/y/z, scale, translate-x/y/z
-- Smooth Buttons: color, scaling, fonts
-- Routing transitions, layered depth, glassmorphism
+Tecnologías: Python, Pytest, Selenium WebDriver, Requests, Page Object Model y pytest-html.`,
+		url: 'https://github.com/bluware-dev/proyecto-final-automation-testing',
+	},
+	{
+		id: 'fakestore-cli',
+		title: 'FakeStore CLI',
+		image: 'images/fakestore-cli.webp',
+		description:
+			'CLI minimalista en JavaScript para interactuar con la API pública FakeStoreAPI.',
+		verbose: `Desarrollada con Node.js y argumentos de línea de comandos.
 
-Performance & Optimizations:
-- GPU layering, memoization, efficient re-renders
-- will-change estratégico, lazy loading de efectos
-- State management con hooks locales y Context API`,
-			url: 'https://github.com/bluware-dev/portfolio',
-			image: '/images/portfolio.webp',
-		},
-	],
-	ecosistema: [],
-};
+Tecnologías: JavaScript, Node.js, CLI y FakeStoreAPI.`,
+		url: 'https://github.com/bluware-dev/fakestore-cli',
+	},
+	{
+		id: 'portfolio-astro',
+		title: 'Portfolio Astro',
+		image: 'images/portfolio-astro.webm',
+		description: 'Portfolio alternativo.',
+		verbose: `Portfolio alternativo disponible en bluware-astro.vercel.app
+		
+		Hecho completamente con Astro y TypeScript, con implementacion de tema claro/oscuro e internacionalizacion robusta tipo i18n.`,
+		url: 'https://bluware-astro.vercel.app',
+	},
+];

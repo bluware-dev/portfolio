@@ -1,9 +1,9 @@
 /**
- * Data para TechCards.
- * @param {string} name Nombre de la tecnología.
+ * Tecnologías respaldadas por la experiencia y los proyectos actuales.
+ * @param {string} name Nombre visible de la tecnología.
  * @param {'font'|'image'} type Tipo de ícono.
- * @param {string} icon Recurso o clase del ícono.
- * @param {string} color Color principal.
+ * @param {string} icon Clase de Nerd Font o recurso.
+ * @param {string} color Clase de color principal.
  * @param {string} [iconClassName] Clases CSS opcionales.
  */
 export const langIcons = [
@@ -17,55 +17,40 @@ export const langIcons = [
 	{
 		name: 'JavaScript',
 		type: 'font',
-		icon: 'nf-dev-javascript nf-dev-html5 nf-dev-css3',
+		icon: 'nf-dev-javascript',
 		color: 'text-[#F7DF1E]',
 		iconClassName: 'text-shadow-lg text-shadow-accent-orange-bold',
 	},
 	{
-		name: 'HTML5',
+		name: 'TypeScript',
 		type: 'font',
-		icon: 'nf-dev-html5',
-		color: 'text-[#E44D26]',
-		iconClassName: 'text-shadow-lg text-shadow-pearl',
-	},
-	{
-		name: 'CSS3',
-		type: 'font',
-		icon: 'nf-dev-css3',
-		color: 'text-[#1572B6]',
+		icon: 'nf-dev-typescript',
+		color: 'text-[#3178C6]',
 		iconClassName: 'text-shadow-lg text-shadow-pearl',
 	},
 	{
 		name: 'Bash',
 		type: 'font',
 		icon: 'nf-dev-bash',
-		color: 'text-[#4EAA25]',
-		iconClassName: 'text-shadow-lg text-shadow-pearl',
-	},
-	// TODO: Demostrar proyectos Java mas adelante...
-	// {
-	// 	name: 'Java',
-	// 	type: 'font',
-	// 	icon: 'nf-dev-java',
-	// 	color: 'text-[#007396]',
-	// 	iconClassName: 'text-shadow-lg text-shadow-accent-red',
-	// },
-	{
-		name: 'SQL',
-		type: 'font',
-		icon: 'nf-oct-database',
-		color: 'text-[#CC2927]',
-		iconClassName: 'text-shadow-sm text-shadow-accent-red',
+		color: 'text-[#989898]',
+		iconClassName: 'text-shadow-lg text-shadow-accent-yellow-bold',
 	},
 ];
 
 export const techIcons = [
 	{
-		name: 'Linux',
+		name: 'Node.js',
 		type: 'font',
-		icon: 'nf-dev-linux',
-		color: 'text-[#FCC624]',
-		iconClassName: 'text-shadow-sm text-shadow-accent-orange-bold',
+		icon: 'nf-dev-nodejs',
+		color: 'text-[#339933]',
+		iconClassName: 'text-shadow-lg text-shadow-pearl scale-150',
+	},
+	{
+		name: 'Express',
+		type: 'font',
+		icon: 'nf-dev-express',
+		color: 'text-[#FFFFFF]',
+		iconClassName: 'text-shadow-lg text-shadow-pearl',
 	},
 	{
 		name: 'React',
@@ -82,32 +67,42 @@ export const techIcons = [
 		iconClassName: 'text-shadow-lg text-shadow-pearl',
 	},
 	{
-		name: 'TailwindCSS',
+		name: 'Tailwind CSS',
 		type: 'font',
 		icon: 'nf-dev-tailwindcss',
 		color: 'text-[#38BDF8]',
 		iconClassName: 'text-shadow-lg text-shadow-pearl',
 	},
 	{
-		name: 'Node.js',
+		name: 'Firebase',
 		type: 'font',
-		icon: 'nf-dev-nodejs',
-		color: 'text-[#339933]',
-		iconClassName: 'text-shadow-lg text-shadow-pearl scale-150',
+		icon: 'nf-dev-firebase',
+		color: 'text-[#FFCA28]',
+		iconClassName: 'text-shadow-lg text-shadow-pearl',
 	},
 	{
-		name: 'Express',
+		name: 'Firestore',
 		type: 'font',
-		icon: 'nf-dev-express',
-		color: 'text-[#FFFFFF]',
-		iconClassName: 'text-shadow-lg text-shadow-pearl',
+		icon: 'nf-fa-database',
+		color: 'text-[#FFCA28]',
+		iconClassName: 'text-shadow-sm text-shadow-pearl',
 	},
 	{
 		name: 'SQLite',
 		type: 'font',
 		icon: 'nf-fa-database',
-		color: 'text-[#003B57]',
+		color: 'text-[#8FC7E8]',
 		iconClassName: 'text-shadow-sm text-shadow-pearl',
+	},
+];
+
+export const toolIcons = [
+	{
+		name: 'Linux',
+		type: 'font',
+		icon: 'nf-dev-linux',
+		color: 'text-[#EECE27]',
+		iconClassName: 'text-shadow-lg text-shadow-accent-yellow',
 	},
 	{
 		name: 'Git',
@@ -120,81 +115,53 @@ export const techIcons = [
 		name: 'GitHub',
 		type: 'font',
 		icon: 'nf-fa-github',
-		color: 'text-[#181717]',
-		iconClassName: 'text-shadow-lg text-shadow-pearl',
-	},
-	// Demostrar Data Science & Machine Learning mas adelante...
-	// {
-	// 	name: 'Pandas',
-	// 	type: 'font',
-	// 	icon: 'nf-dev-pandas',
-	// 	color: 'text-[#150458]',
-	// 	iconClassName: 'text-shadow-lg text-shadow-accent-blue',
-	// },
-	// {
-	// 	name: 'Numpy',
-	// 	type: 'font',
-	// 	icon: 'nf-dev-numpy',
-	// 	color: 'text-[#013243]',
-	// 	iconClassName: 'text-shadow-xl text-shadow-accent-teal',
-	// },
-];
-
-export const hobbyIcons = [
-	{
-		name: 'QEMU',
-		type: 'image',
-		icon: '/logos/qemu.svg',
-		color: 'text-[#E40053]',
-		iconClassName: 'shadow-svg text-lg-0',
-	},
-	{
-		name: 'Arch',
-		type: 'font',
-		icon: 'nf-linux-archlinux',
-		color: 'text-[#1793D1]',
+		color: 'text-[#FFFFFF]',
 		iconClassName: 'text-shadow-lg text-shadow-pearl',
 	},
 	{
-		name: 'Debian',
+		name: 'Pytest',
 		type: 'font',
-		icon: 'nf-linux-debian',
-		color: 'text-[#A81D33]',
+		icon: 'nf-dev-pytest',
+		color: 'text-[#0A9EDC]',
 		iconClassName: 'text-shadow-lg text-shadow-pearl',
 	},
-	// No aportan mucho al perfil...
-	// {
-	// 	name: 'FreeBSD',
-	// 	type: 'font',
-	// 	icon: 'nf-linux-freebsd',
-	// 	color: 'text-[#AB2B28]',
-	// 	iconClassName: 'text-shadow-lg text-shadow-accent-red',
-	// },
-	// {
-	// 	name: 'Alpine',
-	// 	type: 'font',
-	// 	icon: 'nf-linux-alpine',
-	// 	color: 'text-[#0D597F]',
-	// 	iconClassName: 'text-shadow-lg text-shadow-pearl',
-	// },
-	// {
-	// 	name: 'Fedora',
-	// 	type: 'font',
-	// 	icon: 'nf-linux-fedora',
-	// 	color: 'text-[#51A2DA]',
-	// 	iconClassName: 'text-shadow-lg text-shadow-pearl',
-	// },
 	{
-		name: 'Godot',
+		name: 'Selenium',
 		type: 'font',
-		icon: 'nf-dev-godot',
-		color: 'text-[#478CBF]',
+		icon: 'nf-dev-selenium',
+		color: 'text-[#43B02A]',
+		iconClassName: 'text-shadow-lg text-shadow-pearl',
+	},
+	{
+		name: 'Requests',
+		type: 'font',
+		icon: 'nf-md-web',
+		color: 'text-[#FFFFFF]',
+		iconClassName: 'text-shadow-lg text-shadow-pearl',
+	},
+	{
+		name: 'Pandas',
+		type: 'font',
+		icon: 'nf-dev-pandas',
+		color: 'text-[#150458]',
+		iconClassName: 'text-shadow-lg text-shadow-accent-blue',
+	},
+	{
+		name: 'NumPy',
+		type: 'font',
+		icon: 'nf-dev-numpy',
+		color: 'text-[#4DABCF]',
+		iconClassName: 'text-shadow-lg text-shadow-pearl',
+	},
+	{
+		name: 'Matplotlib',
+		type: 'font',
+		icon: 'nf-dev-matplotlib',
+		color: 'text-[#11557C]',
 		iconClassName: 'text-shadow-lg text-shadow-pearl',
 	},
 ];
 
 export const conditionalIcons = {
 	GitHub: 'text-shadow-lg text-shadow-lg-0',
-	Deno: 'text-shadow-lg text-shadow-lg-0',
-	QEMU: 'shadow-svg text-accent-orange-bold',
 };
