@@ -31,7 +31,7 @@ export default function HomeIntro() {
 			<div
 				style={{ willChange: 'transform' }}
 				className={`font-bigblueterm ${
-					isFirstRender.current ? 'delay-[250ms] duration-1250' : ''
+					isFirstRender.current ? 'delay-250 duration-1250' : ''
 				} ease-in-out ${isReady ? 'translate-y-5' : '-translate-y-200'}`}
 			>
 				{/* Title Bounce */}
@@ -39,7 +39,7 @@ export default function HomeIntro() {
 					style={{ willChange: 'transform' }}
 					className={`${
 						isFirstRender.current
-							? 'delay-[1250ms] duration-750'
+							? 'delay-1250 duration-750'
 							: 'delay-[0ms] duration-500'
 					} ease-in-out ${
 						isReady
@@ -53,8 +53,8 @@ export default function HomeIntro() {
 							style={{ willChange: 'opacity' }}
 							className={`text-accent-purple-bold pointer-events-none absolute -z-10 blur-xl select-none ${
 								isFirstRender.current
-									? 'delay-[1500ms] duration-1000 sm:delay-[3000ms]'
-									: 'delay-[150ms] duration-1000'
+									? 'delay-1500 duration-1000 sm:delay-3000'
+									: 'delay-150 duration-1000'
 							} ${isReady ? 'opacity-65' : 'opacity-0'} `}
 						>
 							<span className={delivery['animate-title']}>
@@ -64,15 +64,15 @@ export default function HomeIntro() {
 
 						{/* Texto principal */}
 						<span className="ml-2 inline-flex items-center select-none">
-							<span className="to-accent-blue-dark bg-gradient-to-b from-blue-400 bg-clip-text font-bold text-transparent">
+							<span className="to-accent-blue-dark bg-linear-to-b from-blue-400 bg-clip-text font-bold text-transparent">
 								Blu
 							</span>
 
-							<span className="from-accent-red to-accent-red-dark mr-3 ml-2 flex items-center bg-gradient-to-b bg-clip-text text-transparent">
+							<span className="from-accent-red to-accent-red-dark mr-3 ml-2 flex items-center bg-linear-to-b bg-clip-text text-transparent">
 								{'</>'}
 							</span>
 
-							<span className="from-lg-3 to-lg-0 bg-gradient-to-b bg-clip-text font-bold text-transparent">
+							<span className="from-lg-3 to-lg-0 bg-linear-to-b bg-clip-text font-bold text-transparent">
 								Web
 							</span>
 						</span>
@@ -85,8 +85,8 @@ export default function HomeIntro() {
 				style={{ willChange: 'transform' }}
 				className={`h-5 text-3xl ${
 					isFirstRender.current
-						? 'delay-[1500ms] duration-250'
-						: 'delay-[100ms] duration-250'
+						? 'delay-1500 duration-250'
+						: 'delay-100 duration-250'
 				} ease-in-out ${
 					isReady
 						? '-translate-y-8 rotate-x-0'
@@ -98,11 +98,11 @@ export default function HomeIntro() {
 					style={{ willChange: 'transform, text-shadow' }}
 					className={`${
 						isFirstRender.current
-							? 'delay-[1500ms] duration-750'
-							: 'delay-[150ms] duration-500'
+							? 'delay-1500 duration-750'
+							: 'delay-150 duration-500'
 					} ease-out ${
 						isReady
-							? 'text-shadow-accent-orange-dark text-shadow-xl -translate-y-0'
+							? 'text-shadow-accent-orange-dark text-shadow-xl translate-y-0'
 							: 'translate-y-2 text-shadow-none'
 					}`}
 				>
