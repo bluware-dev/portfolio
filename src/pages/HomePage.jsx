@@ -16,10 +16,10 @@ export default function HomePage() {
 	return (
 		<div id="home">
 			<Helmet>
-				<title>Elian Jofre (Blu) | Full-Stack Software Developer</title>
+				<title>Elian Jofre (Blu) | Software Developer</title>
 				<meta
 					name="description"
-					content="Portfolio de Elian Jofre (Blu), desarrollador de software enfocado en web apps rápidas y escalables. Experiencia en React, Astro, Node.js y Python."
+					content="Portfolio profesional de Elian Jofre (Blu), Software Developer con experiencia en desarrollo web, aplicaciones modulares, linux y automatización."
 				/>
 				<link rel="canonical" href="https://bluware.vercel.app" />
 			</Helmet>

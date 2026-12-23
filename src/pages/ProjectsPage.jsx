@@ -31,7 +31,7 @@ export default function ProjectsPage() {
 				<title>Proyectos | Elian Jofre (Blu)</title>
 				<meta
 					name="description"
-					content="Lista de mis proyectos, incluyendo portfolios y aplicaciones web rápidas y escalables."
+					content="Proyectos de desarrollo web, análisis de datos y automatización de pruebas."
 				/>
 				<link
 					rel="canonical"
@@ -44,7 +44,7 @@ export default function ProjectsPage() {
 					Mis Proyectos
 				</h1>
 				<p className="text-lg-1 text-shadow-dg-0/50 text-shadow-xl text-xl font-semibold">
-					Explora mis proyectos organizados por categorías
+					Explora mis proyectos
 				</p>
 			</header>
 
