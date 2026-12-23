@@ -81,11 +81,11 @@ function TechCard({
 			aria-pressed={nameVisible}
 			onClick={handleClick}
 			onMouseEnter={trigger}
-			className={`${BASE_CLASSES} ${cardClasses} focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-blue`}
+			className={`${BASE_CLASSES} ${cardClasses} focus-visible:outline-accent-blue focus-visible:outline-2 focus-visible:outline-offset-2`}
 		>
 			<span
 				aria-hidden="true"
-				className={`pointer-events-none absolute bottom-full left-1/2 z-30 mb-1 -translate-x-1/2 whitespace-nowrap rounded border border-accent-blue-bold bg-dg-0 px-2 py-1 text-sm font-semibold text-pearl shadow-lg group-hover:opacity-85 group-focus-visible:opacity-100 ${nameVisible ? 'opacity-85' : 'opacity-0'}`}
+				className={`border-accent-blue-bold bg-dg-0 text-pearl pointer-events-none absolute bottom-full left-1/2 z-30 mb-1 -translate-x-1/2 rounded border px-2 py-1 text-sm font-semibold whitespace-nowrap shadow-lg group-hover:opacity-85 group-focus-visible:opacity-100 ${nameVisible ? 'opacity-85' : 'opacity-0'}`}
 			>
 				{name}
 			</span>

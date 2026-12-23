@@ -1,119 +1,126 @@
-<div align="center">
+# React & Tailwind CSS Portfolio
 
-# React & TailwindCSS Portfolio
+Portfolio personal desarrollado con React y Tailwind CSS, organizado mediante componentes reutilizables y una arquitectura basada en Atomic Design.
 
-**Portfolio modular y escalable construido con arquitectura atómica**
-
-_Filosofías: ATOMIC DESIGN, DRY, KISS, UNIX, YAGNI_
+**Principios de desarrollo:** Atomic Design, DRY, KISS, YAGNI y Separation of Concerns.
 
 ---
+
+<div align="center">
 
 <table align="center">
 <tr>
 <td align="center">
-<a href="https://github.com/bluware-dev"><img src="https://github.com/bluware-dev.png" width="125px;"/><br /><b>Elian (Blu)</b></a><br/>Software Developer
+<a href="https://github.com/bluware-dev"><img src="https://github.com/bluware-dev.png" width="110px" alt="Elian Jofré"/><br/><b>Elian (Blu)</b></a><br/>Software Developer
 </td>
 </tr>
 </table>
 
 [![License](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
-[![React](https://img.shields.io/badge/React-19+-61DAFB?logo=react)](https://reactjs.org/)
-[![Vite](https://img.shields.io/badge/Vite-7+-646CFF?logo=vite)](https://vitejs.dev/)
+[![React](https://img.shields.io/badge/React-19+-61DAFB?logo=react&logoColor=black)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-7+-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
 
 </div>
 
-## 📁 Estructura del Proyecto
+## Estructura del proyecto
 
-```
+```text
 portfolio/
-├── src/                   # Código fuente principal
-│   ├── components/        # Componentes React (arquitectura atómica)
-│   │   ├── atoms/         # Componentes básicos reutilizables
-│   │   ├── molecules/     # Combinaciones de atoms
-│   │   ├── organisms/     # Secciones complejas de UI
-│   │   └── templates/     # Layouts y wrappers de página
-│   ├── context/           # React Context providers
-│   ├── data/              # Configuraciones y datos estáticos
-│   ├── examples/          # Ejemplos de uso miscelaneos (sandbox, no tests)
-│   ├── hooks/             # Custom hooks reutilizables
-│   ├── lib/               # Utilidades y helpers
-│   ├── pages/             # Componentes de página (routing)
-│   └── styles/            # CSS global y variables
-├── public/                # Assets estáticos (imágenes, logos)
-└── ...                    # Configuración de herramientas
+├── src/
+│   ├── components/
+│   │   ├── atoms/         # Componentes básicos
+│   │   ├── molecules/     # Composiciones reutilizables
+│   │   ├── organisms/     # Secciones de interfaz
+│   │   └── templates/     # Estructuras de página
+│   ├── context/           # Context providers
+│   ├── data/              # Datos estáticos
+│   ├── examples/          # Ejemplos de implementación
+│   ├── hooks/             # Custom hooks
+│   ├── lib/               # Utilidades
+│   ├── pages/             # Vistas y rutas
+│   └── styles/            # Estilos globales y variables
+├── public/                # Recursos estáticos
+└── ...                    # Configuración del proyecto
 ```
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vite" height="40" alt="vite logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="40" alt="css logo" />
+
+<img src="https://skillicons.dev/icons?i=js,react,tailwind,vite,html,css" height="40" alt="JavaScript, React, Tailwind CSS, Vite, HTML y CSS"/>
+
 </div>
 
-- **React 19+** - Hooks Modernos, Custom Hooks, Concurrent Features, Optimización con `useMemo`/`useCallback`, render profiling
-- **React Router DOM** - Portfolio con filosofia minimalista **no-scroll**, 3 paginas: **[ Proyectos | Home | Contacto ]**
-- **Vite 7** - Tree-shaking agresivo, builds optimizados
-- **TailwindCSS 3** - Utility-first + CSS custom properties para theming dinámico
-- **JavaScript** - JSDoc type annotations, altamente documentado, destructuring avanzado
-- **Native Web APIs** - View Transitions, Intersection Observer, CSS Grid
+- **React 19:** componentes funcionales, Hooks, Custom Hooks y optimización de renderizado.
+- **React Router DOM:** navegación entre vistas mediante una arquitectura no-scroll de tres páginas: Projects, Home y Contact.
+- **Vite 7:** entorno de desarrollo y sistema de construcción.
+- **Tailwind CSS 3:** estilos utilitarios y personalización mediante CSS Custom Properties.
+- **JavaScript:** ES Modules, JSDoc y documentación de tipos.
+- **Native Web APIs:** View Transitions, Intersection Observer y CSS Grid.
 
-## ⚡ Características Técnicas
+## Características técnicas
 
-**Optimización de Performance**
+### Renderizado y rendimiento
 
-- Memoización estratégica con `React.memo` y hooks de optimización
-- CSS animations con GPU acceleration (`will-change`, `transform`)
-- Lazy loading inteligente de componentes y assets
+- Uso de `React.memo`, `useMemo` y `useCallback` donde corresponde.
+- Animaciones CSS mediante `transform` y `opacity`.
+- Uso de `will-change` para elementos animados específicos.
+- Carga diferida de componentes y recursos cuando resulta conveniente.
 
-**Sistema de Diseño**
+### Sistema de estilos
 
-- Tokens CSS (`--color-*`) para consistencia visual
-- Responsive scaling con transform global para pixel-perfect UI
-- Arquitectura de color de tres niveles: palette → functional → contextual
+- Variables CSS para colores y configuración visual.
+- Organización de tokens en niveles de paleta, funcionalidad y contexto.
+- Diseño responsive.
+- Integración de Tailwind CSS con estilos personalizados.
 
-**Gestión de Estado**
+### Gestión de estado
 
-- Context API para estado global sin overhead de Redux
-- Custom hooks para encapsular lógica compleja (`useDelivery`, `useFakeFirstRender`)
-- State machines implícitas para flows de UI complejos
+- Context API para compartir estado entre componentes.
+- Custom Hooks para encapsular lógica reutilizable.
+- Separación entre lógica de interacción y presentación.
 
-## 🏗️ Filosofía de Desarrollo
+## Arquitectura y organización
 
-- **🔥 DRY** - Cero duplicación de código, abstracciones inteligentes, encapsulación tanto semántica como funcional.
-- **⚡ KISS** - Soluciones elegantes sobre clever hacks
-- **🧩 Atomic Design** - Composición jerárquica estricta
-- **📦 Separation of Concerns** - Lógica, presentación y datos desacoplados
-- **🎯 Performance-First** - Fluidez garantizada, **LCP ~500 ms**, Optimizaciones Mobile, Bundle size optimizado, Assets comprimidos, JSDelivr
+El proyecto utiliza Atomic Design para organizar los componentes según su nivel de composición:
 
-## 🚀 Getting Started
+- **Atoms:** elementos básicos de interfaz.
+- **Molecules:** combinaciones de componentes básicos.
+- **Organisms:** secciones completas de interfaz.
+- **Templates:** estructuras reutilizables para las páginas.
+
+La organización complementa los siguientes principios:
+
+- **DRY:** evitar duplicación de lógica y estructuras.
+- **KISS:** mantener implementaciones simples y comprensibles.
+- **YAGNI:** incorporar funcionalidades cuando existe una necesidad concreta.
+- **Separation of Concerns:** separar responsabilidades entre datos, lógica y presentación.
+
+## Getting Started
+
+Requisitos: Node.js y npm | pnpm | bun.
 
 ```bash
-pnpm install && pnpm dev
+bun install
+bun dev
 ```
 
-## 📊 Análisis Técnico
+## Documentación
 
-**[Ver Análisis Completo con Gemini](https://g.co/gemini/share/2b2790735716)** - Auditoría detallada de arquitectura, patterns y decisiones de ingeniería.
+[DeepWiki - Análisis del proyecto](https://deepwiki.com/bluware-dev/portfolio)
 
-**[Ver Documentacion Generada por DeepWiki](https://deepwiki.com/bluware-dev/portfolio)** - Documentacion generada por IA de arquitectura con diagramas incluidos.
+Documentación técnica generada automáticamente, con información sobre la estructura y los componentes del repositorio.
 
-## 📄 Licencia
+## Licencia
 
-Este proyecto está bajo la **BSD 3-Clause License**. Consulta el archivo [LICENSE](LICENSE) para más detalles.
+Este proyecto está distribuido bajo la licencia **BSD 3-Clause**.
+
+Consulta el archivo [LICENSE](LICENSE) para conocer sus términos.
 
 ---
 
 <div align="center">
 
-_Proyecto orientado a detalle y funcionamiento robusto._
+_Portfolio personal de desarrollo web._
 
 </div>

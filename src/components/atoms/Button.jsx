@@ -23,7 +23,7 @@ export default function Button({
 			onClick={onClick}
 			disabled={disabled}
 			type={type}
-			className={`rounded-md text-center cursor-pointer transition ${className}`}
+			className={`cursor-pointer rounded-md text-center transition ${className}`}
 		>
 			{children}
 		</button>

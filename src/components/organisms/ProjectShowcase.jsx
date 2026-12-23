@@ -50,7 +50,7 @@ function ScrollIndicator({ children }) {
 		<div className="group relative h-full">
 			<div
 				ref={scrollRef}
-				className="scrollbar-thin scrollbar-thumb-accent-blue scrollbar-track-dg-0/30 h-full overflow-y-auto pr-2"
+				className="scrollbar-thumb-accent-blue scrollbar-track-dg-0/30 h-full scrollbar-thin overflow-y-auto pr-2"
 			>
 				{children}
 			</div>
@@ -112,7 +112,7 @@ export default function ProjectShowcase({ items = [] }) {
 						<ScrollIndicator>
 							<p
 								ref={scrollRef}
-								className="scrollbar-thin scrollbar-thumb-accent-blue scrollbar-track-dg-0/30 max-h overflow-y-auto text-lg whitespace-pre-line"
+								className="scrollbar-thumb-accent-blue scrollbar-track-dg-0/30 max-h scrollbar-thin overflow-y-auto text-lg whitespace-pre-line"
 							>
 								{items[index].verbose || 'Sin datos extra'}
 							</p>
@@ -131,7 +131,7 @@ export default function ProjectShowcase({ items = [] }) {
 						href={items[index].docsUrl}
 						target="_blank"
 						rel="noopener noreferrer"
-						className="text-lg-1 underline decoration-dotted underline-offset-4 hover:text-accent-blue"
+						className="text-lg-1 hover:text-accent-blue underline decoration-dotted underline-offset-4"
 					>
 						Documentación de {items[index].title}
 					</a>

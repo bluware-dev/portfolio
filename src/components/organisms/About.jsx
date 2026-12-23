@@ -33,9 +33,11 @@ export default function About({ isReady, isFirstRender }) {
 						Elian Jofré (Blu)
 					</span>
 					, Software Developer con experiencia en desarrollo web,
-					aplicaciones modulares, sistemas basados en Linux y automatización.
+					aplicaciones modulares, sistemas basados en Linux y
+					automatización.
 					<br />
-					Trabajo principalmente con JavaScript, TypeScript, Python y Bash.
+					Trabajo principalmente con JavaScript, TypeScript, Python y
+					Bash.
 				</span>
 			</p>
 
@@ -46,8 +48,8 @@ export default function About({ isReady, isFirstRender }) {
 					</h2>
 					<article className="mb-2">
 						<h3 className="text-base font-bold">
-							Software Developer | Consultora Privada de Desarrollo de
-							Software | 2025
+							Software Developer | Consultora Privada de
+							Desarrollo de Software | 2025
 						</h3>
 						<ul className="mt-0.5 list-disc space-y-0.5 pl-4">
 							<li>
@@ -66,16 +68,17 @@ export default function About({ isReady, isFirstRender }) {
 					</article>
 					<article className="mb-2">
 						<h3 className="text-base font-bold">
-							Tutor Extracurricular de Pensamiento Computacional | UBA
-							XXI | 2024-2025
+							Tutor Extracurricular de Pensamiento Computacional |
+							UBA XXI | 2024-2025
 						</h3>
 						<ul className="mt-0.5 list-disc space-y-0.5 pl-4">
 							<li>
-								Enseñanza de programación y algoritmos utilizando
-								Python.
+								Enseñanza de programación y algoritmos
+								utilizando Python.
 							</li>
 							<li>
-								Diseño de ejercicios prácticos y material didáctico.
+								Diseño de ejercicios prácticos y material
+								didáctico.
 							</li>
 							<li>
 								Acompañamiento en resolución de problemas,
